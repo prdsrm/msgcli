@@ -49,3 +49,8 @@ factures-matched/
 reconcile/
 *.zip
 .crush/
+
+# Local conversation exports and matched-invoice data
+conversation-*.jsonl
+factures-matched-*/
+factures-vercel/
